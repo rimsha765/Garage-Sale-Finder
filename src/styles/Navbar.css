@@ -1,0 +1,57 @@
+.topbar {
+  height: 74px;
+  background: #fff;
+  border-bottom: 1px solid #e7eee9;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 500;
+  padding: 0 max(24px, calc((100% - 1180px) / 2));
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 700 20px "Space Grotesk";
+  color: #1b6b4a;
+}
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: #e7f2eb;
+  display: grid;
+  place-items: center;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 700;
+  color: #53645a;
+}
+.nav-links a.active,
+.nav-links a:hover {
+  color: #1b6b4a;
+}
+.nav-cta {
+  margin-left: 24px;
+}
+@media (max-width: 650px) {
+  .topbar {
+    padding: 0 16px;
+  }
+  .nav-links {
+    gap: 12px;
+    font-size: 12px;
+  }
+  .nav-cta {
+    display: none;
+  }
+  .brand {
+    font-size: 17px;
+  }
+}

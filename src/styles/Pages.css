@@ -1,0 +1,160 @@
+.hero {
+  background: #eaf3ed;
+  border-radius: 24px;
+  padding: clamp(28px, 6vw, 68px);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 30px;
+  align-items: center;
+  overflow: hidden;
+}
+.hero h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.05;
+  margin: 16px 0;
+}
+.hero-art {
+  min-height: 250px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #c9dfce, #f3dfb9);
+  display: grid;
+  place-items: center;
+  font-size: 100px;
+}
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+.search-row {
+  display: flex;
+  gap: 10px;
+  margin: 22px 0;
+}
+.search-wrap {
+  position: relative;
+  flex: 1;
+}
+.search-wrap input {
+  padding-left: 42px;
+}
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+  color: #728078;
+}
+.toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 16px 0 22px;
+}
+.filter-chip {
+  border: 1px solid #dce6df;
+  background: white;
+  border-radius: 30px;
+  padding: 9px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #42544a;
+}
+.filter-chip.selected {
+  background: #e5f1e9;
+  border-color: #1b6b4a;
+  color: #1b6b4a;
+}
+.content-card {
+  background: white;
+  border: 1px solid #e4ebe6;
+  border-radius: 16px;
+  padding: 22px;
+}
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+.map-frame {
+  height: 540px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #dce6df;
+}
+.map-frame .leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 22px;
+}
+.detail-image {
+  height: 280px;
+  border-radius: 16px;
+  background: #e8eee9;
+  display: grid;
+  place-items: center;
+  font-size: 90px;
+}
+.detail-list {
+  display: grid;
+  gap: 13px;
+  margin: 18px 0;
+}
+.detail-list div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  color: #53645a;
+}
+.bottom-nav {
+  display: none;
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero-art {
+    min-height: 170px;
+  }
+  .detail-layout,
+  .two-col {
+    grid-template-columns: 1fr;
+  }
+  .map-frame {
+    height: 440px;
+  }
+  .bottom-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    border-top: 1px solid #e4ebe6;
+    justify-content: space-around;
+    padding: 11px 5px;
+    z-index: 600;
+  }
+  .bottom-nav a {
+    display: grid;
+    justify-items: center;
+    gap: 3px;
+    font-size: 10px;
+    color: #65746b;
+  }
+  .bottom-nav a.active {
+    color: #1b6b4a;
+    font-weight: 800;
+  }
+}
+.back-link {
+  display: inline-block;
+  margin: 8px 0 12px;
+}
+.map-sale-links a:hover {
+  border-color: #1b6b4a;
+}
